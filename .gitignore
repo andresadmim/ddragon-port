@@ -1,0 +1,22 @@
+# Build outputs & CMake artifacts
+build/
+out/
+*.exe
+*.obj
+*.o
+*.lib
+*.a
+*.pdb
+*.ilk
+*.bmp
+*.png
+
+# Never commit ROM sets or extracted/generated ROM data
+*.zip
+*.bin
+*.rom
+*.7z
+/ddragon/
+/rom/
+/roms/
+/generated/
